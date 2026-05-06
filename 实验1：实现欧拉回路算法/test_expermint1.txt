@@ -1,0 +1,48 @@
+测试用例文档
+
+1. 测试用例 1: 欧拉回路 (Eulerian Circuit)
+输入:
+4 4
+1 2
+2 3
+3 4
+4 1
+
+预期输出:
+Graph has an Eulerian Circuit.
+Eulerian Path: 1 -> 4 -> 3 -> 2 -> 1
+
+说明:
+- 图是连通的，且每个节点的度数都是偶数。符合欧拉回路的条件。
+
+---
+
+2. 测试用例 2: 欧拉通路 (Eulerian Path)
+输入:
+3 3
+1 2
+2 3
+3 2
+
+预期输出:
+Graph has an Eulerian Path.
+Eulerian Path: 1 -> 2 -> 3 -> 2
+
+说明:
+- 图是连通的，且有两个奇度节点。符合欧拉通路的条件。
+
+---
+
+3. 测试用例 3: 非连通图 (Disconnected Graph)
+输入:
+4 2
+1 2
+3 4
+
+预期输出:
+Graph is not connected.
+
+说明:
+- 图是非连通的，因此无法判断是否为欧拉回路或通路。
+
+
